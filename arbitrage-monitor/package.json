@@ -1,0 +1,15 @@
+{
+  "name": "arbitrage-monitor",
+  "version": "1.0.0",
+  "description": "Crypto arbitrage price monitor for Variational and Lighter",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "vercel build"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
